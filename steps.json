@@ -22,7 +22,10 @@
           "args": [
             "{\"workload\": \"${workload}\", \"strategy\": \"${strategy}\", \"property\": \"prop_${property}\", \"timeout\": ${timeout}}"
           ],
-          "run_at": "${workload_path}"
+          "run_at": "${workload_path}",
+          "env": {
+            "ETNA_SHRINKS": "${shrink_budget}"
+          }
         }
       }
     ]
